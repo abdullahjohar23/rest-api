@@ -46,6 +46,7 @@ class _HomePageState extends State<HomePage> {
         return Scaffold(
             body: Center(
                 child: Padding(
+                    // padding: const EdgeInsets.symmetric(horizontal: 15),
                     padding: const EdgeInsets.symmetric(horizontal: 15),
 
                     child: Text(
